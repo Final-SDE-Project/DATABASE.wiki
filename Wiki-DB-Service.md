@@ -1,5 +1,6 @@
 #Database Service
 This layer communicates directly with the local database (SQLite DB)
+
 WSDL location: https://sde-database.herokuapp.com/ws/people?wsdl
 
 ##Supported Methods
