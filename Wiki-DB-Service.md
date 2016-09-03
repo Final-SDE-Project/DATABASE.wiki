@@ -3,7 +3,7 @@ This layer communicates directly with the local database (SQLite DB)
 WSDL location: https://sde-database.herokuapp.com/ws/people?wsdl
 
 ##Supported Methods
-*public List<Person> readPersonList();
+* public List<Person> readPersonList();
 *public Person readPerson(Long id);
 *public void updatePerson(Person person);
 *public Person createPerson(Person person);
