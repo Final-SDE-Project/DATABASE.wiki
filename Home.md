@@ -1,5 +1,11 @@
 #Database Service
-This layer communicates directly with the local database (SQLite DB)
+This layer communicates directly with the local database (SQLite DB). The Database consists of 4 tables:
+* Person
+* HealthMeasureHistory
+* MeasureDefinition
+* Goal
+
+Current health measures and latest goals can be extracted from 'HealthMeasureHistory' and 'Goal' tables as well as history of them. Most of these queries have been implemented in the 'DATA ACCESS LAYER' of this server.
 
 WSDL location: https://sde-database.herokuapp.com/ws/people?wsdl
 
